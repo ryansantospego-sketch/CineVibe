@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CineVibe</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #101b20;
+      color: white;
+    }
+    header {
+      padding: 22px;
+      background: #172b30;
+      border-bottom: 2px solid #24c69a;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .logo { font-size: 27px; font-weight: bold; color: #38d9a9; }
+    nav { display: flex; gap: 16px; flex-wrap: wrap; }
+    nav a { color: white; text-decoration: none; font-size: 14px; }
+    main { padding: 28px 20px; max-width: 1000px; margin: auto; }
+    .hero {
+      padding: 45px 25px;
+      border-radius: 18px;
+      background: linear-gradient(120deg, #145b50, #174d75);
+    }
+    .hero h1 { font-size: 36px; margin-bottom: 10px; }
+    .hero p { color: #e0f5ef; line-height: 1.6; }
+    .section-title { margin-top: 35px; }
+    .movies {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 16px;
+    }
+    .movie {
+      background: #1b2b31;
+      padding: 18px;
+      border-radius: 12px;
+      border: 1px solid #345057;
+    }
+    .poster {
+      height: 145px;
+      background: linear-gradient(145deg, #236e60, #254d79);
+      border-radius: 8px;
+      display: grid;
+      place-items: center;
+      font-size: 42px;
+    }
+    .movie h3 { font-size: 16px; }
+    footer { text-align: center; padding: 30px; color: #a8c1bd; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">🎬 CineVibe</div>
+    <nav>
+      <a href="#">Início</a>
+      <a href="#">Descobrir</a>
+      <a href="#">Minha coleção</a>
+      <a href="#">Meu perfil</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Seu próximo filme favorito está aqui.</h1>
+      <p>Descubra histórias, explore o cinema e encontre filmes que combinam com você.</p>
+    </section>
+
+    <h2 class="section-title">🍿 Explore o universo do cinema</h2>
+    <div class="movies">
+      <div class="movie">
+        <div class="poster">🎞️</div>
+        <h3>Descobrir filmes</h3>
+        <p>Encontre sua próxima história.</p>
+      </div>
+      <div class="movie">
+        <div class="poster">⭐</div>
+        <h3>Minha coleção</h3>
+        <p>Organize seus filmes favoritos.</p>
+      </div>
+      <div class="movie">
+        <div class="poster">🏆</div>
+        <h3>Premiações</h3>
+        <p>Explore o mundo dos prêmios.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>© 2026 CineVibe — Feito para quem ama cinema.</footer>
+</body>
+</html>
